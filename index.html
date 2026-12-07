@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yours Truly Sanjay</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Comfortaa:wght@400;700&family=Lobster&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Tamil:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-personal: a creative's own journal, warm and confident, never corporate
+   IDEA a kraft-paper scrapbook: real posters taped down, handwritten notes in the margins
+   PICTURE a pinboard of Sanjay's own campaign posters, taped and tilted, in the first screen
+   COLOUR camel kraft (his site) leads, paper cream supports, mango yellow is the accent; kumkum red + turmeric for Sanjaya Uvacha
+   TYPE Comfortaa (his headline) + Lobster titles + Caveat notes + Merriweather body, as on his Google Site
+   LAYOUT laptop: title left, pinboard right, facts strip below; phone: title, pinboard, facts stacked */
+:root{color-scheme:light dark;--bg:light-dark(#F4E8D8,#1C140F);--ink:light-dark(#22160F,#F3E6D5);--mut:light-dark(#6A5444,#C7B19C);--card:light-dark(#FFFBF4,#2A1F18);--line:light-dark(#DCC7AE,#4A382B);--camel:light-dark(#B8865B,#5B3C26);--oncamel:light-dark(#1D120B,#FBEFE0);--mango:#FFC23A;--kum:light-dark(#9C1B23,#6F1219);--tur:#F5B60A}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 Merriweather,Georgia,serif;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1200px;margin-inline:auto}
+.lob{font-family:Lobster,'Brush Script MT',cursive;font-weight:400;letter-spacing:0;line-height:1.1}
+.cav{font-family:Caveat,'Comic Sans MS',cursive}
+.com{font-family:Comfortaa,'Trebuchet MS',sans-serif}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 22px;border-radius:999px;font:700 15px/1.2 Comfortaa,sans-serif;text-decoration:none;border:2px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--mango);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:20;background:var(--camel);color:var(--oncamel);border-bottom:2px solid color-mix(in srgb,var(--oncamel) 18%,transparent)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:400 17px Comfortaa,sans-serif}
+.mono{width:38px;height:38px;display:grid;place-items:center;background:#FFFBF4;color:#1D120B;border-radius:6px;font:italic 700 17px Merriweather,serif;letter-spacing:-.06em}
+nav ul{display:flex;gap:4px 18px;flex-wrap:wrap;list-style:none;margin:0;padding:0;font:700 14px Comfortaa,sans-serif}
+nav ul a{text-decoration:none;padding:8px 2px;display:inline-block}
+nav ul a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+@media(max-width:600px){nav ul{gap:2px 14px;font-size:13px}.brand span:last-child{display:none}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mono">SG</span><span>Yours Truly Sanjay</span></a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#story">Story</a></li>
+      <li><a href="#uvacha">Sanjaya Uvacha</a></li>
+      <li><a href="#journey">Journey</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<style>
+.hero{background:var(--camel);color:var(--oncamel);padding-bottom:0}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font:700 clamp(44px,6.4vw,84px)/1.02 Comfortaa,sans-serif;letter-spacing:-.035em;margin:0 0 18px;text-wrap:balance}
+.hero .note{font:500 clamp(24px,2.6vw,31px)/1.25 Caveat,cursive;margin:0 0 26px;max-width:30ch}
+.hero .btn{border-color:var(--oncamel);background:var(--oncamel);color:var(--camel)}
+.hero .btn.ghost{background:transparent;color:var(--oncamel)}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.board{position:relative;width:100%;max-width:580px;aspect-ratio:1/1;margin-inline:auto}
+.pin{position:absolute;margin:0;background:#FFFBF4;padding:8px 8px 10px;box-shadow:0 2px 0 rgba(0,0,0,.08),0 10px 18px -8px rgba(40,20,5,.45);transition:transform .25s}
+.pin img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.pin::before{content:"";position:absolute;top:-11px;left:50%;width:72px;height:22px;transform:translateX(-50%) rotate(-3deg);background:rgba(255,232,170,.78);box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.pin:hover{transform:rotate(0) scale(1.04);z-index:5}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,5vw,64px);border-top:2px solid color-mix(in srgb,var(--oncamel) 25%,transparent)}
+.facts div{padding:22px 20px 26px 0}
+.facts div+div{padding-left:22px;border-left:2px solid color-mix(in srgb,var(--oncamel) 25%,transparent)}
+.facts b{display:block;font:700 clamp(26px,3vw,38px)/1.1 Comfortaa,sans-serif;letter-spacing:-.03em;margin-bottom:6px;white-space:nowrap}
+.facts span{font-size:14.5px;line-height:1.5}
+@media(max-width:820px){.hgrid{grid-template-columns:minmax(0,1fr)}.board{max-width:460px}}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}.facts div,.facts div+div{padding:16px 0;border-left:0;border-top:2px solid color-mix(in srgb,var(--oncamel) 25%,transparent)}.facts div:first-child{border-top:0}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <h1>Hi, I'm Sanjay.</h1>
+        <p class="note">A digital marketer from Chennai who writes the hook, imagines the visual, runs the campaign, and then checks whether it worked.</p>
+        <div class="cta">
+          <a class="btn" href="#work">See my work</a>
+          <a class="btn ghost" href="#contact">Say hello</a>
+        </div>
+      </div>
+      <div class="board" aria-label="A few of Sanjay's campaign posters">
+        <figure class="pin" style="left:1%;top:6%;width:42%;transform:rotate(-6deg)"><img src="img/travel.jpg" alt="Travel brand poster: They called it the perfect holiday"></figure>
+        <figure class="pin" style="left:31%;top:0;width:39%;transform:rotate(4deg)"><img src="img/kadal-2.jpg" alt="Kadal-laye Illa reveal poster"></figure>
+        <figure class="pin" style="left:59%;top:9%;width:40%;transform:rotate(-3deg)"><img src="img/postcard.jpg" alt="Postcard from your next chapter poster"></figure>
+        <figure class="pin" style="left:8%;top:47%;width:41%;transform:rotate(3deg)"><img src="img/daydream.jpg" alt="Still dreaming of owning land on ECR poster"></figure>
+        <figure class="pin" style="left:47%;top:50%;width:42%;transform:rotate(-5deg)"><img src="img/sale-live.jpg" alt="The coastal plot sale is live poster"></figure>
+      </div>
+    </div>
+    <div class="facts">
+      <div><b>~12% → ~48%</b><span>qualified lead allocation in two months, after restructuring Meta campaigns around intent</span></div>
+      <div><b>₹600–1,000</b><span>cost per lead and per qualified lead, depending on the project</span></div>
+      <div><b>Engineer → marketer</b><span>B.Tech ECE at VIT Chennai, then MBA in Digital Marketing. Now at Crystal Homes.</span></div>
+    </div>
+  </div>
+</header>
+
+<style>
+.story{background:var(--bg)}
+.sgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.story h2{font-size:clamp(34px,4.4vw,52px);margin:0 0 22px}
+.poem{font:500 clamp(25px,2.6vw,32px)/1.3 Caveat,cursive;margin:0}
+.poem p{margin:0 0 18px}
+.prose p{margin:0 0 16px;max-width:62ch}
+.stop{font:700 clamp(20px,2vw,24px)/1.45 Comfortaa,sans-serif;letter-spacing:-.01em;border-left:6px solid var(--mango);padding:4px 0 4px 18px;margin:24px 0 0}
+@media(max-width:760px){.sgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story" id="story">
+  <div class="wrap sgrid">
+    <div>
+      <h2 class="lob">A short story about Sanjay</h2>
+      <div class="poem">
+        <p>Some people see a blank page.<br>I see a possibility.</p>
+        <p>A line waiting to become a story.<br>A thought waiting to become a campaign.<br>A visual waiting to become an idea people remember.</p>
+      </div>
+    </div>
+    <div class="prose">
+      <p>My interests live where creativity meets communication: content writing, copywriting and scriptwriting, visual concepts, performance marketing and social media.</p>
+      <p>I enjoy building ideas from scratch, not borrowing them. Finding the right hook, shaping the narrative, imagining how it should look, and then understanding how it performs in the real world. That entire journey excites me.</p>
+      <p>Beyond marketing, I find inspiration in reading, painting and music. They sharpen the way I observe, imagine and express ideas.</p>
+      <p class="stop">Good creativity should make someone stop. Make them feel. Make them remember. And sometimes, make them act.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--card);border-block:2px solid var(--line)}
+.work>.wrap>h2{font-size:clamp(38px,5vw,60px);margin:0 0 6px}
+.lede{font:500 clamp(22px,2.2vw,27px)/1.3 Caveat,cursive;color:var(--mut);margin:0 0 clamp(32px,4vw,52px)}
+.case{margin-bottom:clamp(44px,6vw,80px)}
+.case h3{font:700 clamp(26px,3vw,36px)/1.12 Comfortaa,sans-serif;letter-spacing:-.025em;margin:0 0 8px;text-wrap:balance}
+.meta{font:700 14px/1.5 Comfortaa,sans-serif;color:var(--mut);margin:0 0 12px}
+.case>p{max-width:68ch;margin:0 0 22px}
+.series{font:700 clamp(23px,2.2vw,28px)/1.2 Caveat,cursive;margin:26px 0 14px}
+.strip+.series{margin-top:40px}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.shot{margin:0;background:#FFFBF4;padding:7px 7px 4px;box-shadow:0 8px 16px -10px rgba(40,20,5,.55);transition:transform .25s}
+.shot:nth-child(odd){transform:rotate(-1.4deg)}
+.shot:nth-child(even){transform:rotate(1.2deg)}
+.shot:hover{transform:rotate(0) translateY(-4px)}
+.shot img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.shot figcaption{font:700 19px/1.2 Caveat,cursive;color:#2A1B12;text-align:center;padding:7px 2px 4px}
+.hooks{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:20px 0 0}
+.hooks li{font:italic 15px/1.4 Merriweather,serif;background:var(--bg);border:1.5px solid var(--line);border-radius:999px;padding:8px 16px}
+@media(max-width:900px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <h2 class="lob">A few of my ideas</h2>
+    <p class="lede">Real campaigns, real posters. I wrote the copy and built the concept for every one of these.</p>
+
+    <article class="case">
+      <h3>Retargeting that never repeats itself</h3>
+      <p class="meta">Crystal Homes · Beach-side plots on ECR · Two retargeting series</p>
+      <p>People who had already seen the offer kept meeting a fresh idea instead of the same ad twice. Each creative borrows an everyday moment (a daydream, a phone call, a boarding pass) to carry one message.</p>
+      <p class="series">Series one: make the launch price urgent (₹2,399/sq.ft before the post-launch ₹2,599)</p>
+      <div class="strip">
+        <figure class="shot"><img src="img/daydream.jpg" alt="Still dreaming of owning land on ECR" loading="lazy"><figcaption>The daydream</figcaption></figure>
+        <figure class="shot"><img src="img/sale-live.jpg" alt="The coastal plot sale is live" loading="lazy"><figcaption>The sale is live</figcaption></figure>
+        <figure class="shot"><img src="img/right-call.jpg" alt="You called looking for the right plot" loading="lazy"><figcaption>The right call</figcaption></figure>
+        <figure class="shot"><img src="img/callback.jpg" alt="Your search for an ECR plot just called back" loading="lazy"><figcaption>The callback</figcaption></figure>
+        <figure class="shot"><img src="img/boarding-pass.jpg" alt="Your coastal plot is waiting to be locked, boarding pass" loading="lazy"><figcaption>The boarding pass</figcaption></figure>
+      </div>
+      <p class="series">Series two: the offer window (₹2,199/sq.ft, free registration and a year of free maintenance, till 30 September)</p>
+      <div class="strip">
+        <figure class="shot"><img src="img/green-signal.jpg" alt="Your ECR plans just got the green signal" loading="lazy"><figcaption>The green signal</figcaption></figure>
+        <figure class="shot"><img src="img/weekends.jpg" alt="Some weekends deserve a permanent address" loading="lazy"><figcaption>Permanent address</figcaption></figure>
+        <figure class="shot"><img src="img/postcard.jpg" alt="Postcard from your next chapter" loading="lazy"><figcaption>The postcard</figcaption></figure>
+        <figure class="shot"><img src="img/next-move.jpg" alt="Your next move is taking shape" loading="lazy"><figcaption>Taking shape</figcaption></figure>
+        <figure class="shot"><img src="img/coastal-edition.jpg" alt="The coastal edition of ownership" loading="lazy"><figcaption>Coastal edition</figcaption></figure>
+      </div>
+      <ul class="hooks">
+        <li>Your ECR plans just got the green signal</li>
+        <li>Some weekends deserve a permanent address</li>
+        <li>Postcard from your next chapter</li>
+        <li>Your next move is taking shape</li>
+        <li>The coastal edition of ownership</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<style>
+.kadal{background:var(--mango);color:#1D120B}
+.kgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.kadal h3{font:400 clamp(40px,5.4vw,66px)/1.02 Lobster,cursive;margin:0 0 10px}
+.kadal .meta{color:#4A3420}
+.kadal .q{font:700 clamp(24px,2.4vw,30px)/1.25 Caveat,cursive;margin:0 0 22px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+.steps b{font:700 17px/1.4 Comfortaa,sans-serif}
+.steps i{grid-row:span 2;width:40px;height:40px;border-radius:50%;background:#1D120B;color:var(--mango);display:grid;place-items:center;font:700 22px Caveat,cursive;font-style:normal}
+.steps span{font-size:15.5px;line-height:1.55}
+.quad{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,22px)}
+.kadal .shot{box-shadow:0 10px 20px -10px rgba(60,30,0,.6)}
+@media(max-width:820px){.kgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band kadal" aria-labelledby="kadal-t">
+  <div class="wrap kgrid">
+    <div>
+      <p class="meta">Crystal Homes · Crystal Coastal Enclave · Reveal campaign</p>
+      <h3 id="kadal-t">“Kadal-laye Illa!”</h3>
+      <p class="q">A playful Tamil hook: it's not in the sea, it's on ECR.</p>
+      <ol class="steps">
+        <li><i>1</i><b>The hook</b><span>A surprised face and binoculars. The viewer is searching for a sea-side plot.</span></li>
+        <li><i>2</i><b>The reveal</b><span>Beach-side plots from ₹16L, close to Mahabalipuram.</span></li>
+        <li><i>3</i><b>The reason to act</b><span>Launch dates (12 to 14 Sept), with the clubhouse, pool and pickleball court up front.</span></li>
+      </ol>
+    </div>
+    <div class="quad">
+      <figure class="shot"><img src="img/kadal-1.jpg" alt="Kadal-laye Illa poster with binoculars" loading="lazy"></figure>
+      <figure class="shot"><img src="img/kadal-2.jpg" alt="Kadal-laye Illa launch poster" loading="lazy"></figure>
+      <figure class="shot"><img src="img/kadal-3.jpg" alt="Kadal-laye Illa beach side plots poster" loading="lazy"></figure>
+      <figure class="shot"><img src="img/kadal-4.jpg" alt="Kadal-laye Illa plots from 16L poster" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.duo{background:var(--card)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:stretch}
+.panel{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:clamp(22px,3vw,34px);display:flex;flex-direction:column}
+.panel h3{font:700 clamp(24px,2.6vw,31px)/1.15 Comfortaa,sans-serif;letter-spacing:-.02em;margin:0 0 8px}
+.script{margin:6px 0 18px;padding:0;list-style:none;border-top:1.5px dashed var(--line)}
+.script li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1.5px dashed var(--line);font-size:15.5px;line-height:1.5}
+.script b{font:700 14px/1.6 Comfortaa,sans-serif;color:var(--mut)}
+.tang{font:500 clamp(22px,2.1vw,26px)/1.3 Caveat,cursive;background:var(--mango);color:#1D120B;padding:16px 20px;border-radius:4px;margin:auto 0 0;transform:rotate(-.8deg)}
+.bars{display:grid;gap:14px;margin:8px 0 22px}
+.bar{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.5em;gap:12px;align-items:center;font:700 14px Comfortaa,sans-serif}
+.bar .t{height:34px;background:color-mix(in srgb,var(--ink) 9%,transparent);border-radius:6px;overflow:hidden}
+.bar .f{height:100%;border-radius:6px;background:var(--camel)}
+.bar.after .f{background:var(--ink)}
+.bar .v{font-size:20px;white-space:nowrap;text-align:right}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 18px}
+.kpis div{background:var(--card);border:1.5px solid var(--line);border-radius:10px;padding:14px 16px}
+.kpis b{display:block;font:700 clamp(22px,2.3vw,28px)/1.15 Comfortaa,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.kpis span{font-size:14px;line-height:1.45;color:var(--mut)}
+.small{font-size:14.5px;color:var(--mut);margin:auto 0 0}
+@media(max-width:860px){.dgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.kpis{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band duo" aria-label="Copy and performance">
+  <div class="wrap dgrid">
+    <article class="panel">
+      <p class="meta">Video script · Thottam by Crystal Homes</p>
+      <h3>Selling a summer, not a farmland</h3>
+      <ul class="script">
+        <li><b>Hook</b><span>What if mango season lasted all year, from your own grove?</span></li>
+        <li><b>Picture</b><span>Family, harvest, a nap under the tree: a summer memory.</span></li>
+        <li><b>Twist</b><span>Keep what you need, sell the rest. Extra income.</span></li>
+        <li><b>Close</b><span>“Not just farmland”, then Thottam, then book a site visit.</span></li>
+      </ul>
+      <p class="tang">“Varusham full-ah maambazha season-ah irundha… eppadi irukkum? Adhuvum andha maambazham unga sondha thottathula irundhu vandhaa?”</p>
+    </article>
+    <article class="panel">
+      <p class="meta">Performance · Meta Ads · Crystal Homes</p>
+      <h3>From more leads to the right leads</h3>
+      <p style="margin:0 0 14px">I restructured the Meta campaigns around buyer intent instead of chasing volume. Qualified lead allocation, two months apart:</p>
+      <div class="bars">
+        <div class="bar"><span>Before</span><div class="t"><div class="f" style="width:11%"></div></div><span class="v">~10–12%</span></div>
+        <div class="bar after"><span>After</span><div class="t"><div class="f" style="width:48%"></div></div><span class="v">~48%</span></div>
+      </div>
+      <div class="kpis">
+        <div><b>₹600–1,000</b><span>CPL and CQL, depending on the project</span></div>
+        <div><b>35–40%</b><span>of leads qualified, across projects</span></div>
+      </div>
+      <p class="small">Focusing on lead quality brought the spend down too. With regular follow-ups, those leads have turned into a good number of conversions.</p>
+    </article>
+  </div>
+</section>
+
+<style>
+.more{background:var(--card);padding-top:0}
+.more h3{font:700 clamp(24px,2.6vw,30px)/1.2 Comfortaa,sans-serif;margin:0 0 18px}
+.mgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.5vw,28px);align-items:stretch}
+.tile{border:2px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px;text-decoration:none;background:var(--bg);transition:transform .2s}
+a.tile:hover{transform:translateY(-3px)}
+.tile .cav{font-size:26px;line-height:1.1;font-weight:700}
+.tile p{margin:0;font-size:15px;line-height:1.55}
+.tile .go{font:700 14px Comfortaa,sans-serif;margin-top:auto}
+.tile.img{padding:10px}
+.tile.img .shot{transform:none;box-shadow:none;padding:0}
+@media(max-width:820px){.mgrid{grid-template-columns:minmax(0,1fr)}.tile.img{max-width:420px}}
+</style>
+<section class="band more" aria-label="More work">
+  <div class="wrap">
+    <h3>Also in my reel</h3>
+    <div class="mgrid">
+      <div class="tile img">
+        <figure class="shot"><img src="img/travel.jpg" alt="They called it the perfect holiday, travel brand poster" loading="lazy"><figcaption>Created for a travel brand</figcaption></figure>
+      </div>
+      <a class="tile" href="https://www.youtube.com/watch?v=sXPopLGOOx8">
+        <span class="cav">Power of Branding</span>
+        <p>A conceptual meme video I wrote and made, on why branding matters. More meme videos made for a brand's social page; happy to show them all when we meet.</p>
+        <span class="go">Watch on YouTube →</span>
+      </a>
+      <a class="tile" href="https://docs.google.com/presentation/d/1Ki0EDgweYD_zchgzsZBbPzyd5BDDRjdxMiHMo2SpMTk/present">
+        <span class="cav">From Ideas to Impact</span>
+        <p>The full 12-slide portfolio deck: every creative series, the Thottam and Santorini scripts, and the performance story in detail.</p>
+        <span class="go">Open the deck →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.uv{background:var(--kum);color:#FFF4E2;position:relative;overflow:hidden}
+.uv::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;border:26px solid color-mix(in srgb,var(--tur) 22%,transparent);pointer-events:none}
+.ugrid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,64px);align-items:center;position:relative;z-index:1}
+.word{font:700 clamp(46px,6.6vw,86px)/1 Merriweather,Georgia,serif;letter-spacing:-.03em;margin:6px 0 4px}
+.word .u{font-family:'Noto Serif Tamil',serif;color:var(--tur);font-size:1.08em;margin-inline:.02em}
+.tag{font:700 clamp(26px,2.6vw,32px)/1.2 Caveat,cursive;color:var(--tur);margin:0 0 18px}
+.uv .meta{color:#F2CFC0}
+.uv p{max-width:58ch}
+.uv .btn{background:var(--tur);border-color:var(--tur);color:#2A0A0C}
+.uv .btn.ghost{background:transparent;color:#FFF4E2;border-color:#FFF4E2}
+.ustats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ustats div{background:rgba(0,0,0,.18);border:1.5px solid rgba(255,244,226,.25);border-radius:12px;padding:16px 18px}
+.ustats .big{grid-column:1/-1;background:var(--tur);color:#2A0A0C;border-color:var(--tur)}
+.ustats b{display:block;font:700 clamp(28px,3.2vw,40px)/1.1 Comfortaa,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.ustats .big b{font-size:clamp(46px,6vw,72px)}
+.ustats span{font-size:14.5px;line-height:1.45}
+.asof{font-size:13px;color:#F2CFC0;margin:10px 0 0}
+@media(max-width:820px){.ugrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band uv" id="uvacha">
+  <div class="wrap ugrid">
+    <div>
+      <p class="meta">My own content brand · Instagram &amp; YouTube · launched 16 Nov 2026</p>
+      <h2 class="word" aria-label="Sanjaya Uvacha">Sanjaya <span class="u" aria-hidden="true">உ</span>vacha</h2>
+      <p class="tag">Let's talk divine.</p>
+      <p>In the Gita, Sanjaya is the narrator who sees everything and tells it. I'm Sanjay, and I narrate Tamil temples, slokams and saints in Tanglish, made for Gen Z.</p>
+      <p>I built it end to end. I studied 12 competing pages to find the gap (Tamil temples across every tradition, with the original verse and how to visit). I named the brand, designed the logo idea (the Tamil உ standing in for the U), set up a four-posts-a-week series system, and write, shoot and edit every post.</p>
+      <div class="cta" style="margin-top:22px">
+        <a class="btn" href="https://www.instagram.com/sanjaya_uvacha/">Follow on Instagram</a>
+        <a class="btn ghost" href="https://www.youtube.com/@sanjayuvacha_26">Watch on YouTube</a>
+      </div>
+    </div>
+    <div>
+      <div class="ustats">
+        <div class="big"><b>2.1K views</b><span>on my best Reel, about 14 times my follower count</span></div>
+        <div><b>152</b><span>Instagram followers</span></div>
+        <div><b>76</b><span>YouTube subscribers</span></div>
+        <div><b>18</b><span>videos on YouTube</span></div>
+        <div><b>3 weeks</b><span>since launch</span></div>
+      </div>
+      <p class="asof">Numbers as of 7 December 2026.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.journey{background:var(--bg)}
+.journey h2{font-size:clamp(36px,4.6vw,54px);margin:0 0 8px}
+.path{list-style:none;margin:clamp(26px,4vw,44px) 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:relative}
+.path::before{content:"";position:absolute;left:0;right:0;top:15px;border-top:3px dashed var(--camel)}
+.path li{position:relative;padding:44px 18px 0 0}
+.path li::before{content:"";position:absolute;top:4px;left:0;width:22px;height:22px;border-radius:50%;background:var(--bg);border:4px solid var(--camel)}
+.path li.now::before{background:var(--mango);border-color:var(--ink)}
+.path b{display:block;font:700 18px/1.3 Comfortaa,sans-serif;letter-spacing:-.01em;margin-bottom:4px}
+.path .when{font:700 20px/1.2 Caveat,cursive;color:var(--mut);display:block;margin-bottom:6px}
+.path span{font-size:14.5px;line-height:1.55;display:block}
+.edu{margin-top:clamp(30px,4vw,48px);display:flex;flex-wrap:wrap;gap:10px 28px;font:700 15px/1.5 Comfortaa,sans-serif}
+.edu span{border-bottom:3px solid var(--mango)}
+@media(max-width:900px){.path{grid-template-columns:minmax(0,1fr);gap:22px}.path::before{left:9px;right:auto;top:6px;bottom:6px;border-top:0;border-left:3px dashed var(--camel)}.path li{padding:0 0 0 44px}}
+</style>
+<section class="band journey" id="journey">
+  <div class="wrap">
+    <h2 class="lob">How I got here</h2>
+    <p class="lede" style="margin-bottom:0">Curiosity about how things work, then about how ideas move people.</p>
+    <ol class="path">
+      <li><span class="when">where it began</span><b>TCS</b><span>Developer. Learned to think in structure and solve problems.</span></li>
+      <li><span class="when">the turn</span><b>Freelance, Melmaruvathur</b><span>Content, social media and digital communication at the grassroots.</span></li>
+      <li><span class="when">into marketing</span><b>Weboin Technologies</b><span>Content, social media and creative communication.</span></li>
+      <li><span class="when">deeper in</span><b>Justo Global</b><span>Performance marketing, paid media, lead generation and campaign optimisation.</span></li>
+      <li class="now"><span class="when">now</span><b>Crystal Homes</b><span>Performance marketing, social media, copy and scripts, creative concepts, campaign planning, reporting and client coordination.</span></li>
+    </ol>
+    <div class="edu"><span>MBA, Digital Marketing · Amity University Online</span><span>B.Tech, Electronics &amp; Communication · VIT Chennai</span></div>
+  </div>
+</section>
+
+<style>
+.beyond{background:var(--card);border-top:2px solid var(--line)}
+.bgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+.beyond h2{font-size:clamp(32px,3.8vw,46px);margin:0 0 18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+.chips li{font:700 14.5px/1.3 Comfortaa,sans-serif;padding:10px 16px;border-radius:999px;background:var(--camel);color:var(--oncamel)}
+.chips li.alt{background:transparent;color:var(--ink);border:2px solid var(--camel)}
+.taught{list-style:none;margin:0;padding:0}
+.taught li{font:500 clamp(23px,2.2vw,28px)/1.3 Caveat,cursive;padding:8px 0;border-bottom:1.5px dashed var(--line)}
+.taught li:last-child{border-bottom:0;font-weight:700}
+.taught em{font-style:normal;background:linear-gradient(transparent 58%,color-mix(in srgb,var(--mango) 70%,transparent) 58%)}
+@media(max-width:760px){.bgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band beyond" aria-label="Skills and influences">
+  <div class="wrap bgrid">
+    <div>
+      <h2 class="lob">What I do</h2>
+      <ul class="chips">
+        <li>Performance marketing</li><li>Meta Ads</li><li>Lead generation</li><li>Campaign optimisation</li>
+        <li class="alt">Copywriting</li><li class="alt">Scriptwriting: English, Tamil, Tanglish</li><li class="alt">Creative concepts</li>
+        <li>Social media management</li><li>Reporting</li><li class="alt">Client coordination</li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="lob">What shaped me</h2>
+      <ul class="taught">
+        <li><em>Painting</em> taught me to notice details.</li>
+        <li><em>Music</em> taught me rhythm.</li>
+        <li><em>Spirituality</em> taught me reflection.</li>
+        <li><em>Service</em> taught me empathy.</li>
+        <li><em>Marketing</em> taught me to bring them all together with purpose.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.contact{background:var(--camel);color:var(--oncamel);text-align:left}
+.contact h2{font-size:clamp(44px,6vw,76px);margin:0 0 10px}
+.contact .note{font:500 clamp(24px,2.4vw,30px)/1.3 Caveat,cursive;margin:0 0 24px;max-width:36ch}
+.cgrid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,4vw,56px);align-items:end}
+.mail{font:700 clamp(20px,2.6vw,30px)/1.2 Comfortaa,sans-serif;letter-spacing:-.02em;word-break:break-all;margin:0 0 16px}
+.contact .btn{border-color:var(--oncamel);background:var(--oncamel);color:var(--camel)}
+.contact .btn.ghost{background:transparent;color:var(--oncamel)}
+.copied{font:700 20px Caveat,cursive;min-height:26px;margin:10px 0 0}
+.links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.links a{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:2px solid color-mix(in srgb,var(--oncamel) 30%,transparent);text-decoration:none;font:700 16px Comfortaa,sans-serif}
+.links a:hover{border-color:var(--oncamel)}
+footer{background:var(--ink);color:var(--bg);padding:26px max(5vw,16px);text-align:center;font:italic 15px/1.6 Merriweather,serif}
+@media(max-width:760px){.cgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap cgrid">
+    <div>
+      <h2 class="lob">Let's get in touch</h2>
+      <p class="note">I'm open to roles in digital and performance marketing. Write to me, I reply quickly.</p>
+      <p class="mail" id="mail">sanjayganesh379@gmail.com</p>
+      <p class="mail" style="margin-top:-6px"><a href="tel:+919840352581" style="text-decoration:none">+91 98403 52581</a></p>
+      <div class="cta">
+        <a class="btn" href="mailto:sanjayganesh379@gmail.com">Email me</a>
+        <button class="btn ghost" type="button" id="copy">Copy email</button>
+      </div>
+      <p class="copied" id="copied" aria-live="polite"></p>
+    </div>
+    <ul class="links">
+      <li><a href="tel:+919840352581">Call · +91 98403 52581 <span>→</span></a></li>
+      <li><a href="https://www.linkedin.com/in/sanjay-ganesh-13595a173/">LinkedIn <span>→</span></a></li>
+      <li><a href="https://www.instagram.com/sanjaya_uvacha/">Instagram · Sanjaya Uvacha <span>→</span></a></li>
+      <li><a href="https://www.youtube.com/@sanjayuvacha_26">YouTube · Sanjaya Uvacha <span>→</span></a></li>
+    </ul>
+  </div>
+</section>
+<footer>The secret of happiness is not only doing what you like, but liking what you do.</footer>
+
+<script>
+{
+  const b=document.getElementById('copy'),o=document.getElementById('copied');
+  b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText('sanjayganesh379@gmail.com');o.textContent='Copied! Talk soon.'}
+    catch(e){o.textContent='Select the address above to copy it.'}
+  });
+}
+</script>
+</body>
+</html>
